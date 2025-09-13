@@ -1,0 +1,15 @@
+{
+  "name": "@supply-chain-monitor/workers",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "python -m celery -A tasks.celery worker --loglevel=info",
+    "worker": "python -m celery -A tasks.celery worker --loglevel=info",
+    "beat": "python -m celery -A tasks.celery beat --loglevel=info",
+    "flower": "python -m celery -A tasks.celery flower",
+    "lint": "ruff check .",
+    "format": "ruff format .",
+    "typecheck": "mypy .",
+    "test": "pytest"
+  }
+}
